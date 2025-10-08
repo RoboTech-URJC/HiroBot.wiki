@@ -1,4 +1,5 @@
-Welcome to the HiroBot wiki!
+¡Presentamos a HiroBot! Con este proyecto pretendemos hacer un robot con el fin de aprender a programar y aprender algo de robótica. La idea es crear un robot con forma similar a un tanque, en algunos aspectos (ruedas de oruga, cañón laser, etc.), con una forma y estilo amigable consiguiendo un concepto estético como Wall-E o el Rover de Planet 51. Con respecto a lo didáctico, tenemos pensado hacer una librería completa para Arduino con el fin de que sea fácil de programar y conseguir que se aprendan los conceptos de programación y se pueda ir avanzando al ritmo que el usuario quiera. Además, queremos en un futuro que pueda ser programado por bloques, para que así los más pequeños puedan hacer uso de ello y aprender también. También, queremos que pueda ser montado desde cero, así como incluir varios sensores como sensor de luz, de ultrasonidos y un sensor IR, así como actuadores (motores y servos).
+
 ## Concept
 ## Materials
 ## Tools
